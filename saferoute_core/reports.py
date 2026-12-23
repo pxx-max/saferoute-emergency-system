@@ -95,7 +95,7 @@ def area_report_html(rows: list[dict[str, Any]], chart_b64: str | None = None) -
             for r in rows
         ],
     )
-    chart = f"<h2>Hotspot chart</h2><img alt='Area frequency chart' src='data:image/png;base64,{chart_b64}'/>" if chart_b64 else ""
+    chart = f"<h2>Hotspot chart</h2><img alt='Area frequency chart' src='data:image/svg+xml;base64,{chart_b64}'/>" if chart_b64 else ""
     return _page("Area-wise Incident Report", f"<h2>Incidents grouped by location</h2>{table}{chart}")
 
 
@@ -127,11 +127,11 @@ def performance_report_html(report: dict[str, Any], charts_b64: dict[str, str] |
     sev = _table(["Severity", "Incidents", "Avg resolution (min)"],
                  [[s["severity"], s["count"], s["avg_resolution_time"]] for s in report["severity_response"]])
     charts = "".join(
-        f"<img alt='{name}' src='data:image/png;base64,{b64}'/>" for name, b64 in (charts_b64 or {}).items()
+        f"<img alt='{name}' src='data:image/svg+xml;base64,{b64}'/>" for name, b64 in (charts_b64 or {}).items()
     )
     content = f"<h2>Overall KPIs</h2><div class='kpis'>{kpis}</div><h2>Team performance</h2>{teams}<h2>Response by severity</h2>{sev}"
     if charts:
-        content += f"<h2>Analytics charts (Matplotlib)</h2>{charts}"
+        content += f"<h2>Analytics charts (NumPy SVG)</h2>{charts}"
     return _page("Emergency Response Performance Report", content)
 
 
@@ -157,14 +157,14 @@ def export_all(manager: Any, out_dir: str | Path) -> dict[str, str]:
     for name, text in files.items():
         (out / name).write_text(text, encoding="utf-8")
         written[name] = str(out / name)
-    area_png = charts.area_frequency_chart(incidents)
-    perf_png = charts.team_performance_chart(teams, assignments)
-    (out / "area_frequency.png").write_bytes(area_png)
-    (out / "team_performance.png").write_bytes(perf_png)
-    (out / "area_report.html").write_text(area_report_html(area_rows, charts.to_base64(area_png)), encoding="utf-8")
+    area_svg = charts.area_frequency_chart(incidents)
+    perf_svg = charts.team_performance_chart(teams, assignments)
+    (out / "area_frequency.svg").write_bytes(area_svg)
+    (out / "team_performance.svg").write_bytes(perf_svg)
+    (out / "area_report.html").write_text(area_report_html(area_rows, charts.to_base64(area_svg)), encoding="utf-8")
     (out / "performance_report.html").write_text(
-        performance_report_html(perf, {"team_performance": charts.to_base64(perf_png)}), encoding="utf-8"
+        performance_report_html(perf, {"team_performance": charts.to_base64(perf_svg)}), encoding="utf-8"
     )
-    for name in ("area_frequency.png", "team_performance.png", "area_report.html", "performance_report.html"):
+    for name in ("area_frequency.svg", "team_performance.svg", "area_report.html", "performance_report.html"):
         written[name] = str(out / name)
     return written

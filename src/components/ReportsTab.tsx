@@ -448,11 +448,11 @@ export default function ReportsTab({ onDataChanged, onNotify, recordVersion }: R
             {perf.chart && (
               <div className="rounded-xl border border-cmd-border bg-cmd-card/85 p-3 xl:col-span-5">
                 <div className="mb-2 text-xs font-semibold text-slate-300">
-                  Embedded Matplotlib Team Performance Chart
+                  Embedded Python Team Performance Chart
                 </div>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={`data:image/png;base64,${perf.chart}`}
+                  src={`data:image/svg+xml;base64,${perf.chart}`}
                   alt="Emergency Response Performance Chart"
                   className="w-full rounded-lg border border-cmd-border/60"
                 />

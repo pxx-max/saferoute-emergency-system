@@ -239,7 +239,7 @@ class TestAnalyticsAndCharts:
         assert set(rendered.keys()) == {"top_types", "area_frequency", "response_time", "severity", "team_performance"}
         for b64 in rendered.values():
             raw = base64.b64decode(b64)
-            assert raw[:8] == b"\x89PNG\r\n\x1a\n"
+            assert raw.startswith(b"<svg")
 
 
 # ===================================================================== Module D: Persistence, Reports & Vercel

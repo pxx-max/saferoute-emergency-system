@@ -7,17 +7,17 @@
 }
 
 body {
-  background-color: #070b14;
-  color: #e2e8f0;
+  background-color: #0B0D10;
+  color: #F3F4F6;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
 }
 
-/* Subtle tactical grid backdrop */
+/* Subtle tactical blueprint grid backdrop */
 .tactical-grid {
   background-image:
-    linear-gradient(to right, rgba(30, 46, 77, 0.22) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(30, 46, 77, 0.22) 1px, transparent 1px);
-  background-size: 32px 32px;
+    linear-gradient(to right, rgba(38, 50, 68, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(38, 50, 68, 0.22) 1px, transparent 1px);
+  background-size: 36px 36px;
 }
 
 ::-webkit-scrollbar {
@@ -25,12 +25,12 @@ body {
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #0b1120;
+  background: #0B0D10;
 }
 ::-webkit-scrollbar-thumb {
-  background: #1e2e4d;
+  background: #263244;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #334155;
+  background: #3B4C66;
 }

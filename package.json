@@ -1,8 +1,8 @@
 {
   "name": "saferoute-emergency-system",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "SafeRoute - Emergency Response & Incident Management System (Next.js + FastAPI on Vercel)",
+  "description": "SafeRoute - 3D Tactical Landing Page + Full-Stack Emergency Response & Incident Management System",
   "scripts": {
     "dev": "next dev",
     "api": "uvicorn api.index:app --reload --port 8000",
@@ -11,15 +11,22 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@react-three/drei": "^10.0.5",
+    "@react-three/fiber": "^9.7.0",
+    "@react-three/postprocessing": "^3.2.2",
+    "gsap": "^3.12.7",
     "lucide-react": "^0.475.0",
     "next": "^15.2.4",
+    "postprocessing": "^6.37.0",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "three": "^0.174.0"
   },
   "devDependencies": {
     "@types/node": "^22.13.10",
     "@types/react": "^19.0.10",
     "@types/react-dom": "^19.0.4",
+    "@types/three": "^0.174.0",
     "autoprefixer": "^10.4.20",
     "postcss": "^8.5.3",
     "tailwindcss": "^3.4.17",

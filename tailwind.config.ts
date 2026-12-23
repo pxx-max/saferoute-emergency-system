@@ -9,13 +9,17 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        charcoal: "#0B0D10",
+        signal: "#F59E0B",
+        crimson: "#EF4444",
+        telemetry: "#06B6D4",
         cmd: {
-          bg: "#070b14",
-          panel: "#0d1424",
-          card: "#111b30",
-          elevated: "#16233d",
-          border: "#1e2e4d",
-          accent: "#38bdf8",
+          bg: "#0B0D10",
+          panel: "#11161E",
+          card: "#161D27",
+          elevated: "#1D2634",
+          border: "#263244",
+          accent: "#F59E0B",
         },
       },
       fontFamily: {

@@ -92,7 +92,7 @@ export default function AnalyticsTab({ analytics }: AnalyticsTabProps) {
             className="inline-flex items-center gap-1.5 rounded-lg border border-cmd-border bg-cmd-card px-3.5 py-2 text-xs font-medium text-slate-200 hover:bg-cmd-elevated"
           >
             <RefreshCw className={`h-3.5 w-3.5 ${loadingCharts ? "animate-spin text-sky-400" : ""}`} />
-            Re-render Matplotlib Charts
+            Re-render Analytics Charts
           </button>
         </div>
 
@@ -203,10 +203,10 @@ export default function AnalyticsTab({ analytics }: AnalyticsTabProps) {
           <div>
             <h3 className="flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-white">
               <BarChart3 className="h-4 w-4 text-sky-400" />
-              Server-Rendered Python Matplotlib Charts (<code className="text-sky-300">/api/analytics/charts</code>)
+              Server-Rendered Python Analytics Charts (<code className="text-sky-300">/api/analytics/charts</code>)
             </h3>
             <p className="text-xs text-slate-400">
-              Rendered headlessly with <code className="text-slate-300">matplotlib.use(&quot;Agg&quot;)</code>
+              Rendered dynamically via NumPy + Python vector SVG engine
               {generatedAt ? ` · Last rendered ${generatedAt.replace("T", " ")}` : ""}
             </p>
           </div>
@@ -239,17 +239,17 @@ export default function AnalyticsTab({ analytics }: AnalyticsTabProps) {
                         <p className="text-xs text-slate-400">{item.subtitle}</p>
                       </div>
                       <a
-                        href={`/api/analytics/charts/${item.key}.png`}
-                        download={`saferoute_${item.key}.png`}
+                        href={`/api/analytics/charts/${item.key}.svg`}
+                        download={`saferoute_${item.key}.svg`}
                         className="inline-flex items-center gap-1 rounded-md border border-cmd-border bg-cmd-panel px-2.5 py-1 text-xs text-slate-300 hover:bg-cmd-elevated"
                       >
                         <Download className="h-3.5 w-3.5" />
-                        PNG
+                        SVG
                       </a>
                     </div>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src={`data:image/png;base64,${b64}`}
+                      src={`data:image/svg+xml;base64,${b64}`}
                       alt={item.title}
                       className="mt-2 w-full rounded-lg border border-cmd-border/60"
                     />

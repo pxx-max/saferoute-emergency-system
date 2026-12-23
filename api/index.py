@@ -287,16 +287,23 @@ def analytics_charts() -> dict[str, Any]:
 
     m = get_manager()
     rendered = charts.render_all_charts(list(m.incidents.values()), list(m.teams.values()), m.assignments)
-    return {"format": "png/base64", "generated_at": datetime.now().isoformat(timespec="seconds"), "charts": rendered}
+    return {
+        "format": "svg/base64",
+        "mime_type": "image/svg+xml",
+        "generated_at": datetime.now().isoformat(timespec="seconds"),
+        "charts": rendered,
+    }
 
 
-@router.get("/analytics/charts/{name}.png")
-def analytics_chart_png(name: str) -> Response:
+@router.get("/analytics/charts/{name}.svg")
+@router.get("/analytics/charts/{name}")
+def analytics_chart_svg(name: str) -> Response:
     from saferoute_core import charts
 
+    clean = name.removesuffix(".svg").removesuffix(".png")
     m = get_manager()
-    png = charts.render_chart(name, list(m.incidents.values()), list(m.teams.values()), m.assignments)
-    return Response(content=png, media_type="image/png")
+    svg = charts.render_chart(clean, list(m.incidents.values()), list(m.teams.values()), m.assignments)
+    return Response(content=svg, media_type="image/svg+xml")
 
 
 # ----------------------------------------------------------- Module D: reports
