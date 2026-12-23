@@ -1,0 +1,132 @@
+[
+    {
+        "assignment_id": "ASN-001",
+        "incident_id": "INC-001",
+        "team_id": "TEAM-01",
+        "dispatched_at": "2026-12-01T14:24:00",
+        "response_status": "Resolved",
+        "resolution_time": 42,
+        "resolved_at": "2026-12-01T15:06:00",
+        "notes": "Fire contained to one floor; no casualties."
+    },
+    {
+        "assignment_id": "ASN-002",
+        "incident_id": "INC-002",
+        "team_id": "TEAM-02",
+        "dispatched_at": "2026-12-02T09:07:00",
+        "response_status": "Resolved",
+        "resolution_time": 18,
+        "resolved_at": "2026-12-02T09:25:00",
+        "notes": "Patient stabilised and transferred to St. John's Hospital."
+    },
+    {
+        "assignment_id": "ASN-003",
+        "incident_id": "INC-003",
+        "team_id": "TEAM-03",
+        "dispatched_at": "2026-12-03T08:43:00",
+        "response_status": "Resolved",
+        "resolution_time": 35,
+        "resolved_at": "2026-12-03T09:18:00",
+        "notes": "Lane cleared; injured shifted to Baptist Hospital."
+    },
+    {
+        "assignment_id": "ASN-004",
+        "incident_id": "INC-004",
+        "team_id": "TEAM-05",
+        "dispatched_at": "2026-12-04T17:25:00",
+        "response_status": "Resolved",
+        "resolution_time": 95,
+        "resolved_at": "2026-12-04T19:00:00",
+        "notes": "Pumps deployed; 14 vehicles towed out."
+    },
+    {
+        "assignment_id": "ASN-005",
+        "incident_id": "INC-005",
+        "team_id": "TEAM-04",
+        "dispatched_at": "2026-12-06T11:33:00",
+        "response_status": "Resolved",
+        "resolution_time": 27,
+        "resolved_at": "2026-12-06T12:00:00",
+        "notes": "Valve isolated; gas dispersed safely."
+    },
+    {
+        "assignment_id": "ASN-006",
+        "incident_id": "INC-006",
+        "team_id": "TEAM-03",
+        "dispatched_at": "2026-12-08T19:48:00",
+        "response_status": "Resolved",
+        "resolution_time": 30,
+        "resolved_at": "2026-12-08T20:18:00",
+        "notes": "First aid given at scene."
+    },
+    {
+        "assignment_id": "ASN-007",
+        "incident_id": "INC-007",
+        "team_id": "TEAM-02",
+        "dispatched_at": "2026-12-10T22:12:00",
+        "response_status": "Resolved",
+        "resolution_time": 22,
+        "resolved_at": "2026-12-10T22:34:00",
+        "notes": "Rehydrated and transported to Narayana Health City."
+    },
+    {
+        "assignment_id": "ASN-008",
+        "incident_id": "INC-008",
+        "team_id": "TEAM-06",
+        "dispatched_at": "2026-12-12T07:00:00",
+        "response_status": "Resolved",
+        "resolution_time": 120,
+        "resolved_at": "2026-12-12T09:00:00",
+        "notes": "Transformer replaced with mobile unit."
+    },
+    {
+        "assignment_id": "ASN-009",
+        "incident_id": "INC-009",
+        "team_id": "TEAM-01",
+        "dispatched_at": "2026-12-14T13:08:00",
+        "response_status": "Resolved",
+        "resolution_time": 55,
+        "resolved_at": "2026-12-14T14:03:00",
+        "notes": "Three shops damaged; fire extinguished."
+    },
+    {
+        "assignment_id": "ASN-010",
+        "incident_id": "INC-010",
+        "team_id": "TEAM-03",
+        "dispatched_at": "2026-12-16T18:33:00",
+        "response_status": "Resolved",
+        "resolution_time": 28,
+        "resolved_at": "2026-12-16T19:01:00",
+        "notes": "Vehicles cleared from toll plaza."
+    },
+    {
+        "assignment_id": "ASN-011",
+        "incident_id": "INC-011",
+        "team_id": "TEAM-02",
+        "dispatched_at": "2026-12-18T07:28:00",
+        "response_status": "Resolved",
+        "resolution_time": 15,
+        "resolved_at": "2026-12-18T07:43:00",
+        "notes": "Patient immobilised and taken to Aster CMI."
+    },
+    {
+        "assignment_id": "ASN-012",
+        "incident_id": "INC-014",
+        "team_id": "TEAM-01",
+        "dispatched_at": "2026-12-21T21:40:00",
+        "response_status": "Dispatched",
+        "resolution_time": null,
+        "resolved_at": null,
+        "notes": "Two fire tenders dispatched from Electronic City station."
+    },
+    {
+        "assignment_id": "ASN-013",
+        "incident_id": "INC-015",
+        "team_id": "TEAM-03",
+        "dispatched_at": "2026-12-22T09:00:00",
+        "response_status": "On-Scene",
+        "resolution_time": null,
+        "resolved_at": null,
+        "notes": "Traffic diverted via Inner Ring Road."
+    }
+]

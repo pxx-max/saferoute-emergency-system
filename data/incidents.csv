@@ -1,0 +1,19 @@
+incident_id,incident_type,location,date,time,severity,status,description,resolution_time,assigned_team
+INC-001,Fire,Electronic City,2026-12-01,14:20,High,Resolved,Electrical fire on 3rd floor of an IT park block near Infosys Gate 1; building evacuated.,42,TEAM-01
+INC-002,Medical,Koramangala,2026-12-02,09:05,Critical,Resolved,Cardiac arrest reported at a cafe on 80 Feet Road; CPR in progress by bystanders.,18,TEAM-02
+INC-003,Traffic Accident,Hebbal,2026-12-03,08:40,High,Resolved,Multi-vehicle collision on Hebbal flyover (airport-bound); two injured and lane blocked.,35,TEAM-03
+INC-004,Flood,Whitefield,2026-12-04,17:15,Medium,Resolved,Waterlogging after heavy rain near Hope Farm Junction; vehicles stranded.,95,TEAM-05
+INC-005,Gas Leak,Indiranagar,2026-12-06,11:30,Critical,Resolved,LPG pipeline leak at a restaurant on 100 Feet Road; area cordoned off.,27,TEAM-04
+INC-006,Traffic Accident,MG Road,2026-12-08,19:45,Medium,Resolved,Two-wheeler skid near Trinity Metro station; rider with minor injuries.,30,TEAM-03
+INC-007,Medical,Electronic City,2026-12-10,22:10,High,Resolved,Worker collapsed with suspected heat stroke at a construction site in Phase 2.,22,TEAM-02
+INC-008,Power Outage,Whitefield,2026-12-12,06:50,Low,Resolved,Transformer failure affecting ITPL Main Road residential blocks.,120,TEAM-06
+INC-009,Fire,Koramangala,2026-12-14,13:05,Critical,Resolved,Kitchen fire spreading to adjacent shops in 5th Block commercial complex.,55,TEAM-01
+INC-010,Traffic Accident,Electronic City,2026-12-16,18:30,High,Resolved,Truck and car collision on Hosur Road elevated expressway toll plaza.,28,TEAM-03
+INC-011,Medical,Hebbal,2026-12-18,07:25,Medium,Resolved,Elderly resident fall with suspected fracture at Hebbal Kempapura apartment.,15,TEAM-02
+INC-012,Flood,Hebbal,2026-12-19,16:00,High,Unresolved,Hebbal lake overflow inundating service road; residents requesting evacuation support.,,
+INC-013,Gas Leak,Whitefield,2026-12-20,10:45,High,Unresolved,Strong gas odour reported in basement parking of a tech park on Whitefield Main Road.,,
+INC-014,Fire,Electronic City,2026-12-21,21:35,Critical,Dispatched,Warehouse fire with heavy smoke near Electronic City Phase 1 industrial area.,,TEAM-01
+INC-015,Traffic Accident,Koramangala,2026-12-22,08:55,Medium,In Progress,Bus and auto-rickshaw collision at Sony World Signal; traffic diversion required.,,TEAM-03
+INC-016,Power Outage,Indiranagar,2026-12-22,20:10,Low,Unresolved,Street-light and signal outage along CMH Road after cable damage.,,
+INC-017,Medical,MG Road,2026-12-23,07:40,Critical,Unresolved,Pedestrian unconscious near Brigade Road junction; ambulance requested.,,
+INC-018,Traffic Accident,Indiranagar,2026-12-23,05:30,Low,Unresolved,Minor fender-bender at Double Road junction; vehicles need towing.,,

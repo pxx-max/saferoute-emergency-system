@@ -1,0 +1,44 @@
+[
+    {
+        "team_id": "TEAM-01",
+        "name": "Bravo Fire Rescue Unit",
+        "specialization": "Fire & Rescue",
+        "availability": "Busy",
+        "base_location": "Electronic City"
+    },
+    {
+        "team_id": "TEAM-02",
+        "name": "Lifeline Medical Response",
+        "specialization": "Medical",
+        "availability": "Available",
+        "base_location": "Koramangala"
+    },
+    {
+        "team_id": "TEAM-03",
+        "name": "Metro Traffic Response Squad",
+        "specialization": "Traffic & Accident Response",
+        "availability": "Busy",
+        "base_location": "MG Road"
+    },
+    {
+        "team_id": "TEAM-04",
+        "name": "HazMat Gas Containment Unit",
+        "specialization": "Hazardous Materials",
+        "availability": "Available",
+        "base_location": "Indiranagar"
+    },
+    {
+        "team_id": "TEAM-05",
+        "name": "Monsoon Flood Rescue Team",
+        "specialization": "Flood & Water Rescue",
+        "availability": "Offline",
+        "base_location": "Hebbal"
+    },
+    {
+        "team_id": "TEAM-06",
+        "name": "Grid Restoration Crew",
+        "specialization": "Power & Utilities",
+        "availability": "Available",
+        "base_location": "Whitefield"
+    }
+]
