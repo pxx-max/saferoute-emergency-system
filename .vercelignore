@@ -1,0 +1,10 @@
+.venv
+venv
+node_modules
+.next
+.pytest_cache
+__pycache__
+*.pyc
+exports
+tests
+.git
